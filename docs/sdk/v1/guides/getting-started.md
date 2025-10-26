@@ -1,3 +1,4 @@
+<!-- Minor wording update for doc readability -->
 ---
 id: getting-started
 title: Getting Started
